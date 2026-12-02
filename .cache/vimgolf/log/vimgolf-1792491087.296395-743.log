@@ -1,0 +1,12 @@
+2026-10-20 19:11:27,300 - INFO - vimgolf started
+2026-10-20 19:11:27,300 - INFO - cleaning stale logs
+2026-10-20 19:11:27,302 - INFO - main(['/home/jjyoung428/.venv/bin/vimgolf', 'put', '5c393a580a5a300009888e2a'])
+2026-10-20 19:11:27,302 - INFO - put(5c393a580a5a300009888e2a)
+2026-10-20 19:11:33,402 - INFO - play(...)
+2026-10-20 19:13:29,521 - INFO - correct: true
+2026-10-20 19:13:29,521 - INFO - keys: sss<BS><BS>s<C-A>f<BS><BS><BS><BS><BS><BS><BS><BS><Right><BS><C-A><BS><C-A><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Left><Left><Left><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><Right><BS><Right><BS><BS><Down><BS><Down><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><Right><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS>just to remober<BS><BS><BS>ve all e<BS>text at<BS>fter;<CR><Esc>ddZZ
+2026-10-20 19:13:29,521 - INFO - score: 203
+2026-10-20 19:15:54,470 - INFO - correct: true
+2026-10-20 19:15:54,470 - INFO - keys: fff<BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><Esc>fafa<BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><BS><Esc><Esc><Esc>f;lDZZ
+2026-10-20 19:15:54,470 - INFO - score: 118
+2026-10-20 19:16:10,293 - INFO - exit(0)

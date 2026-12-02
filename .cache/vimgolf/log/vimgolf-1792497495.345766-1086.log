@@ -1,0 +1,9 @@
+2026-10-20 20:58:15,354 - INFO - vimgolf started
+2026-10-20 20:58:15,354 - INFO - cleaning stale logs
+2026-10-20 20:58:15,355 - INFO - main(['/mnt/c/Windows/system32/.venv/bin/vimgolf', 'put', '9v006233d72d000000000219'])
+2026-10-20 20:58:15,356 - INFO - put(9v006233d72d000000000219)
+2026-10-20 20:58:17,883 - INFO - play(...)
+2026-10-20 20:58:45,792 - INFO - correct: false
+2026-10-20 20:58:45,792 - INFO - keys: %s<BS><Esc><Esc>ZZ
+2026-10-20 20:58:45,792 - INFO - score: 7
+2026-10-20 20:58:47,266 - INFO - exit(0)

@@ -1,0 +1,9 @@
+2026-10-20 20:10:15,348 - INFO - vimgolf started
+2026-10-20 20:10:15,348 - INFO - cleaning stale logs
+2026-10-20 20:10:15,348 - INFO - main(['/home/jjyoung428/.venv/bin/vimgolf', 'put', '6013804df3308e0009368f1c'])
+2026-10-20 20:10:15,349 - INFO - put(6013804df3308e0009368f1c)
+2026-10-20 20:10:21,021 - INFO - play(...)
+2026-10-20 20:10:57,613 - INFO - correct: false
+2026-10-20 20:10:57,613 - INFO - keys: 10G$istu<C-N>,name,age,score<Esc>ZZ
+2026-10-20 20:10:57,613 - INFO - score: 27
+2026-10-20 20:11:11,074 - INFO - exit(0)
