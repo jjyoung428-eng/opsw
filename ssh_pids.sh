@@ -1,0 +1,2 @@
+#!/bin/bash
+ps -ef | grep "[s]sh" | awk '{print $2}'

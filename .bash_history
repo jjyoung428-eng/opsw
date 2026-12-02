@@ -400,3 +400,45 @@ vimgolf put 9v006233d72d000000000219
 export PATH="$HOME/.local/share/gem/ruby/3.2.0/bin:$PATH"
 vimgolf setup
 vimgolf put 9v006233d72d000000000219
+cd ~
+pwd
+git --version
+cd ~
+git init
+git add .
+git commit -m "feat: add base tasks 1-5"
+git config --global user.name "전재영"
+git config --global user.email "jjyoung428@gmail.com"
+git config --global user.name "전재영"
+git config --global user.email "jjyoung428@gmail.com"
+git commit -m "feat: add base tasks 1-5"
+git log --oneline
+cd ~
+echo 'echo "Sensitive information"' > private.sh
+chmod 500 private.sh
+ls -l private.sh
+cd ~ # 또는 과제 진행 디렉터리
+git init
+git add .
+git commit -m "feat: add base tasks 1-5"
+cd ~
+echo ".venv/" >> .gitignore
+git rm -r --cached .venv
+git add .gitignore
+git commit --amend -m "feat: add base tasks 1-5"
+cd ~
+mkdir -p mydir/subdir1 mydir/subdir2
+touch mydir/subdir1/file1.txt mydir/subdir2/file2.txt
+tree mydir
+cd ~
+cat << 'EOF' > archive_mydir.sh
+#!/bin/bash
+cd ~ || exit 1
+tar -cvf mydir.tar mydir
+ls -lh mydir.tar
+EOF
+
+chmod +x archive_mydir.sh
+./archive_mydir.sh
+sudo apt update && sudo apt install -y tree
+tree mydir
