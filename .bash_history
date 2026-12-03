@@ -442,3 +442,76 @@ chmod +x archive_mydir.sh
 ./archive_mydir.sh
 sudo apt update && sudo apt install -y tree
 tree mydir
+cd ~
+printf "Hello Linux\nThis is a test\nHave a good day\n" > original.txt
+cp original.txt backup.txt
+mv original.txt data.txt
+tail -n 2 data.txt
+cd ~
+cat << 'EOF' > count_words.sh
+#!/bin/bash
+cd ~ || exit 1
+wc -w < data.txt
+EOF
+
+chmod +x count_words.sh
+./count_words.sh
+cd ~
+echo 'echo "Sensitive information"' > private.sh
+chmod 500 private.sh
+ls -l private.sh
+cd ~
+cat << 'EOF' > log_perm.sh
+#!/bin/bash
+cd ~ || exit 1
+{
+  echo "=== Permission Change Log ==="
+  date
+  ls -l private.sh
+} >> change_log.txt
+cat change_log.txt
+EOF
+
+chmod +x log_perm.sh
+./log_perm.sh
+cd ~
+mkdir -p logs/old_logs
+touch logs/app.log logs/error.log logs/old_logs/app_old.log
+find ~ -name "*.log"
+cd ~
+cat << 'EOF' > count_logs.sh
+#!/bin/bash
+find ~ -name "*.log" | wc -l
+EOF
+
+chmod +x count_logs.sh
+./count_logs.sh
+ps -ef | grep "[s]sh"
+cd ~
+cat << 'EOF' > ssh_pids.sh
+#!/bin/bash
+ps -ef | grep "[s]sh" | awk '{print $2}'
+EOF
+
+chmod +x ssh_pids.sh
+./ssh_pids.sh
+cd ~
+git add .
+git commit -m "feat: add scripts for additional requirements"
+git remote add origin https://github.com/<본인아이디>/<저장소명>.git
+git branch -M main
+git push -u origin main
+ps -ef | grep "[s]sh"
+cd ~
+cat << 'EOF' > ssh_pids.sh
+#!/bin/bash
+ps -ef | grep "[s]sh" | awk '{print $2}'
+EOF
+
+chmod +x ssh_pids.sh
+./ssh_pids.sh
+cd ~
+git remote remove origin 2>/dev/null || true
+git remote add origin https://github.com/jeon428/opsw.git
+git branch -M main
+git push -u origin main
