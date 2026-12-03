@@ -1,3 +1,4 @@
 === Permission Change Log ===
 Wed Dec  2 19:27:52 KST 2026
 -r-x------ 1 jjyoung428 jjyoung428 29 Dec  2 19:22 private.sh
+2026-12-03 16:34:19 +0900 | private.sh | 600 (-rw-------) -> 500 (-r-x------)
